@@ -1,4 +1,4 @@
-# 👩‍💼 Employee Management System – Final Project for Udemy Java Course
+# 👩‍💼 Employee Management System – Final Project of Java
 
 This is the **final project** for the Java Basic Udemy Course, designed to help you apply everything you've learned — including variables, control flow, loops, arrays, methods, and object-oriented programming (OOP).
 
